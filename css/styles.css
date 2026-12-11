@@ -773,6 +773,8 @@ body {
 }
 .footer-brand .brand { color: #fff; margin-bottom: 10px; }
 .footer-brand p { margin: 0; max-width: 320px; line-height: 1.5; }
+.footer-email { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; color: #fff; font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+.footer-email:hover { text-decoration: underline; }
 .footer-links h4, .footer-network h4 {
   color: #fff; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em;
   margin: 0 0 12px;

@@ -61,7 +61,7 @@
       </form>
 
       <div class="contact-info">
-        <div><strong>Email</strong><br>support@pacificpetcareairways.example</div>
+        <div><strong>Email</strong><br><a href="mailto:admin@pacificpetcareairways.com">admin@pacificpetcareairways.com</a></div>
         <div><strong>Phone</strong><br>(555) 123-4567</div>
         <div><strong>Hours</strong><br>Mon–Fri, 8am–6pm CT</div>
       </div>
@@ -78,6 +78,10 @@
           <span class="brand-name">Pacific Petcare Airways</span>
         </a>
         <p>Real-time tracking for pets on the move — from pickup to a happy home.</p>
+        <a href="mailto:admin@pacificpetcareairways.com" class="footer-email">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+          admin@pacificpetcareairways.com
+        </a>
       </div>
       <div class="footer-links">
         <h4>Site</h4>
@@ -128,7 +132,7 @@
     var body = message + "\n\nFrom: " + name + " (" + email + ")";
 
     document.getElementById("contactEmailBtn").href =
-      "mailto:support@pacificpetcareairways.example?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      "mailto:admin@pacificpetcareairways.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     document.getElementById("contactCallBtn").href = "tel:+15551234567";
 
     var choice = document.getElementById("contactChoice");
